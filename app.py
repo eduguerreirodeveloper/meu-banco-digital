@@ -10,7 +10,7 @@ saldo = 0.0
 label_valor = tk.Label(janela, text="Valor:") #tk.Label cria um rotulo - janela diz onde vai aparecer o texto e text = "valor" guarda o rotulo dentro da variavel
 label_valor.pack(pady=5)#.pack mostra o componente na tela e pady5 coloca espaço vertical de 5 em cima e 5 embaixo
 
-entry_valor = tk.Entry(janela)
+entry_valor = tk.Entry(janela)# tk.Entry é o campo onde o usuario digita - janela diz que pertence a janela principal - entry_valor guarda o valor digitado na variavel 
 entry_valor.pack(pady=5)
 
 def depositar():
